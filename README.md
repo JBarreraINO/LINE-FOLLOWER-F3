@@ -1,8 +1,9 @@
+
 ﻿# ⚡ LINE FOLLOWER F3
 ### High Performance Robotics | Barrera.ino
 
 <p align="center">
-  <img src="docs/images/portada.jpg" width="700">
+  <img width="1434" height="1638" alt="1000429380-scaled-e1759502434821" src="https://github.com/user-attachments/assets/5bf7bc3b-800b-42ef-9f05-0cea92a4f105" />
 </p>
 
 <p align="center">

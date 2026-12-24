@@ -43,7 +43,12 @@ optimization and mechanical engineering.
 - Configurable motor control.
 - Sensor calibration and normalization.
 - Optimized firmware execution.
+## PID Tuning Software
+<img width="754" height="493" alt="{2D7DDA3A-B24E-4531-9E64-D54A7A60BF26}" src="https://github.com/user-attachments/assets/e9b70743-8585-4040-a680-62c9566ef4c4" />
 
+This project includes a dedicated PC software tool for PID tuning and robot configuration.
+
+The software allows users to adjust control parameters, monitor the robot's behavior, and optimize its performance during line-following tests.
 
 
 is a firmware repository for a line follower robot based on the STM32F303K8T6 microcontroller. 
@@ -51,6 +56,9 @@ It contains the embedded software responsible for sensor acquisition, line posit
 
 The project is focused on developing a high-performance line follower platform for robotics competitions, 
 using the STM32 ecosystem and C programming.
+
+
+
 
 ## 🏁 Project Goals
 
